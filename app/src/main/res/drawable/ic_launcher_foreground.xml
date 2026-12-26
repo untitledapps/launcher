@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Untitled mark, launcher variant: the disc without its ring, a search wave at its lower right. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- The disc, a little larger now that the ring is gone: a setting sun cut by four bands. -->
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="1.207" android:scaleY="1.207">
+        <clip-path android:pathData="M36.6,54a17.4,17.4 0 1,0 34.8,0a17.4,17.4 0 1,0 -34.8,0z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M30,30h48v21.9h-48z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M30,54.6h48v2.4h-48z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M30,59.7h48v2.4h-48z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M30,64.8h48v2.4h-48z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M30,69.9h48v2.4h-48z" />
+    </group>
+    <!-- The search wave: a quarter of a circle, apart from the disc. -->
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2.2" android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M80.9,56.35A27,27 0 0,1 56.35,80.9" />
+</vector>
